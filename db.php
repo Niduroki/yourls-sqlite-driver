@@ -64,7 +64,7 @@ function yourls_db_sqlite_connect() {
     yourls_add_filter( 'pre_yourls_info_last_24h', 'yourls_sqlite_last_24h_hits' );         // use this one instead
 
     // Return version for compat
-    yourls_add_filter( 'shunt_get_database_version', function() { return "5.0";} );
+    yourls_add_filter( 'shunt_get_database_version', function() { return "8.0";} );
 
     // Shunt get_all_options to prevent error from SHOW TABLES query
     yourls_add_filter( 'shunt_all_options', 'yourls_sqlite_get_all_options' );
